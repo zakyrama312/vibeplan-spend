@@ -1,0 +1,8 @@
+{
+  "name": "VibePlan & Spend",
+  "description": "Smart itinerary planner and expense tracker that extracts structured JSON from casual text.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
